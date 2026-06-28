@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Figuras | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+      <span class="logo-dot">●</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link active">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu">
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+          </ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <span class="page-hero-tag">COLECCIÓN PREMIUM</span>
+  <h1>Figuras Coleccionables</h1>
+  <p>Descubre nuestra selección curada de figuras de alta calidad, desde iconos del anime hasta leyendas de la cultura pop mundial.</p>
+  <div class="submenu-tabs">
+    <a href="figuras.html" class="tab-link active">🎭 Todas</a>
+    <a href="cultura-pop.html" class="tab-link">🎬 Cultura Pop</a>
+    <a href="anime.html" class="tab-link">🗡️ Anime</a>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1rem;">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active">Todas</button>
+      <button class="filter-btn">Menos de $100K</button>
+      <button class="filter-btn">Edición limitada</button>
+      <button class="filter-btn">Más vendidos</button>
+      <button class="filter-btn">Nuevos</button>
+    </div>
+
+    <div class="grid-4">
+      <!-- ANIME -->
+      <article class="card">
+        <div class="card-badge">ANIME</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0033,#8B2BE2)">
+          <span class="card-emoji">⚔️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Tanjiro Kamado S.H.Figuarts</h3>
+          <p>16cm • Pintura a mano • Accesorios</p>
+          <div class="card-footer"><span class="price">$189.900</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-hot">POPULAR</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#001033,#0040CC)">
+          <span class="card-emoji">🌊</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Inosuke Hashibira Pop Up Parade</h3>
+          <p>17cm • Máscara extraíble • Espadas duales</p>
+          <div class="card-footer"><span class="price">$145.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-sale">−25%</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1000,#FF8C00)">
+          <span class="card-emoji">⚡</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Naruto</span>
+          <h3>Naruto Uzumaki Modo Sabio</h3>
+          <p>20cm • Versión Sage Mode • Pedestal incluido</p>
+          <div class="card-footer">
+            <div><span class="price-old">$220.000</span><br/><span class="price">$165.000</span></div>
+            <a href="tienda.html" class="btn-small">Pedir</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#001a1a,#00F5FF)">
+          <span class="card-emoji">🐉</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Dragon Ball Z</span>
+          <h3>Goku Ultra Instinct S.H.F.</h3>
+          <p>14cm • Efectos de aura LED • Caja premium</p>
+          <div class="card-footer"><span class="price">$210.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <!-- CULTURA POP -->
+      <article class="card">
+        <div class="card-badge" style="background:#E50914">MARVEL</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#330000,#CC0000)">
+          <span class="card-emoji">🕷️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Cultura Pop</span>
+          <h3>Spider-Man No Way Home Funko Pop</h3>
+          <p>9cm • Edición especial glitter • Caja ventana</p>
+          <div class="card-footer"><span class="price">$85.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge" style="background:#003366">DC</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#00001a,#0033CC)">
+          <span class="card-emoji">🦇</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Cultura Pop</span>
+          <h3>Batman The Dark Knight 1/6 Scale</h3>
+          <p>30cm • Traje detallado • Con capa de tela</p>
+          <div class="card-footer"><span class="price">$395.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge">NUEVO</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0000,#8B0000)">
+          <span class="card-emoji">🪄</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Cultura Pop</span>
+          <h3>Harry Potter Funko Deluxe</h3>
+          <p>10cm • Con varita y escoba • Edición Hogwarts</p>
+          <div class="card-footer"><span class="price">$75.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#0a0a0a,#444)">
+          <span class="card-emoji">💀</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Cultura Pop</span>
+          <h3>Venom Bust Figure 1:1 Scale</h3>
+          <p>25cm • Resina pintada a mano • Edición única</p>
+          <div class="card-footer"><span class="price">$285.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="promo-banner"><div class="promo-ticker">
+  <span>🎌 +150 figuras disponibles &nbsp;•&nbsp; 📦 Empaque seguro anti-rotura &nbsp;•&nbsp; ✅ Garantía de autenticidad &nbsp;•&nbsp; 🔥 Pre-order abierto: One Piece Film Red 2025 &nbsp;•&nbsp;</span>
+  <span>🎌 +150 figuras disponibles &nbsp;•&nbsp; 📦 Empaque seguro anti-rotura &nbsp;•&nbsp; ✅ Garantía de autenticidad &nbsp;•&nbsp; 🔥 Pre-order abierto: One Piece Film Red 2025 &nbsp;•&nbsp;</span>
+</div></section>
+
+<!-- CTA -->
+<section class="section" style="text-align:center;">
+  <div class="container">
+    <p class="page-hero-tag">¿NO ENCUENTRAS LO QUE BUSCAS?</p>
+    <h2 class="section-title" style="margin-bottom:1rem;">Pedidos personalizados</h2>
+    <p style="color:rgba(240,240,255,.6);max-width:500px;margin:0 auto 2rem;">Si quieres una figura específica que no está en nuestro catálogo, escríbenos y la conseguimos para ti.</p>
+    <a href="tienda.html" class="btn-primary">Hacer pedido especial</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)">
+      <p>© 2025 NeoCollect — <a href="index.html" style="color:var(--cyan)">Volver al inicio</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      this.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

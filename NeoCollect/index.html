@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeoCollect | Figuras · Hot Wheels · Camisetas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- CANVAS partículas -->
+  <canvas id="particles"></canvas>
+
+  <!-- HEADER / NAV -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+        <span class="logo-dot">●</span>
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Inicio</a></li>
+          <li class="has-submenu">
+            <a href="figuras.html" class="nav-link">Figuras <span class="arrow">▾</span></a>
+            <ul class="submenu">
+              <li><a href="cultura-pop.html">Cultura Pop</a></li>
+              <li><a href="anime.html">Anime</a></li>
+            </ul>
+          </li>
+          <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+          <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+          <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+          <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">⚡ Colección 2025 disponible ahora</p>
+      <h1 class="hero-title glitch" data-text="TU UNIVERSO COLECCIONABLE">TU UNIVERSO COLECCIONABLE</h1>
+      <p class="hero-sub">Figuras de anime • Hot Wheels edición limitada • Camisetas únicas</p>
+      <div class="hero-cta">
+        <a href="tienda.html" class="btn-primary">Explorar tienda</a>
+        <a href="figuras.html" class="btn-ghost">Ver figuras →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">+500</span><span class="stat-l">Productos</span></div>
+        <div class="stat"><span class="stat-n">98%</span><span class="stat-l">Satisfacción</span></div>
+        <div class="stat"><span class="stat-n">3</span><span class="stat-l">Categorías</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="figure-showcase">
+        <div class="figure-card fc1">
+          <div class="figure-icon">🗡️</div>
+          <span>Demon Slayer</span>
+        </div>
+        <div class="figure-card fc2">
+          <div class="figure-icon">🚗</div>
+          <span>Hot Wheels</span>
+        </div>
+        <div class="figure-card fc3">
+          <div class="figure-icon">👕</div>
+          <span>Custom Tees</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVEDADES -->
+  <section class="section" id="novedades">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">NOVEDADES</span>
+        <h2 class="section-title">Llegadas recientes</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card card-new">
+          <div class="card-badge">NUEVO</div>
+          <div class="card-img" style="background:linear-gradient(135deg,#1a0033,#8B2BE2)">
+            <span class="card-emoji">⚔️</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Anime</span>
+            <h3>Figura Tanjiro Kamado S.H.Figuarts</h3>
+            <p>Edición especial con espada intercambiable, 16cm de altura. Pintada a mano.</p>
+            <div class="card-footer">
+              <span class="price">$189.900</span>
+              <a href="tienda.html" class="btn-small">Ver más</a>
+            </div>
+          </div>
+        </article>
+        <article class="card card-new">
+          <div class="card-badge badge-hot">HOT</div>
+          <div class="card-img" style="background:linear-gradient(135deg,#001a33,#00F5FF)">
+            <span class="card-emoji">🏎️</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Hot Wheels</span>
+            <h3>Ferrari F40 Edición Platino 2025</h3>
+            <p>Chasis de metal fundido, ruedas cromadas, numeración única. Serie limitada 500 unidades.</p>
+            <div class="card-footer">
+              <span class="price">$45.000</span>
+              <a href="tienda.html" class="btn-small">Ver más</a>
+            </div>
+          </div>
+        </article>
+        <article class="card card-new">
+          <div class="card-badge badge-sale">−30%</div>
+          <div class="card-img" style="background:linear-gradient(135deg,#0a1a0a,#39FF14)">
+            <span class="card-emoji">👕</span>
+          </div>
+          <div class="card-body">
+            <span class="card-cat">Camisetas</span>
+            <h3>Tee Goku Ultra Instinct Premium</h3>
+            <p>100% algodón peinado, serigrafía DTF 4K resistente a lavados. Tallas XS–3XL.</p>
+            <div class="card-footer">
+              <span class="price-old">$79.900</span>
+              <span class="price">$55.930</span>
+              <a href="tienda.html" class="btn-small">Ver más</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER PROMO -->
+  <section class="promo-banner">
+    <div class="promo-ticker">
+      <span>⚡ ENVÍO GRATIS en compras +$200.000 &nbsp;•&nbsp; 🎁 REGALO SORPRESA en pedidos esta semana &nbsp;•&nbsp; 🔥 ÚLTIMA UNIDAD: Figura Zenitsu Agatsuma &nbsp;•&nbsp; ⏰ OFERTA 48H: Hot Wheels Treasure Hunt −20% &nbsp;•&nbsp;</span>
+      <span>⚡ ENVÍO GRATIS en compras +$200.000 &nbsp;•&nbsp; 🎁 REGALO SORPRESA en pedidos esta semana &nbsp;•&nbsp; 🔥 ÚLTIMA UNIDAD: Figura Zenitsu Agatsuma &nbsp;•&nbsp; ⏰ OFERTA 48H: Hot Wheels Treasure Hunt −20% &nbsp;•&nbsp;</span>
+    </div>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="section section-dark" id="eventos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">EVENTOS</span>
+        <h2 class="section-title">Próximos eventos</h2>
+      </div>
+      <div class="events-grid">
+        <div class="event-card">
+          <div class="event-date"><span class="event-day">12</span><span class="event-month">JUL</span></div>
+          <div class="event-info">
+            <span class="event-type">🎌 Exposición</span>
+            <h3>Anime Fest Bogotá 2025</h3>
+            <p>Participa con nosotros en el stand oficial. Figuras exclusivas del evento, sorteos y descuentos especiales para asistentes.</p>
+            <span class="event-place">📍 Corferias, Bogotá</span>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><span class="event-day">25</span><span class="event-month">JUL</span></div>
+          <div class="event-info">
+            <span class="event-type">🏎️ Coleccionismo</span>
+            <h3>Hot Wheels Collectors Meet</h3>
+            <p>Intercambio y venta de modelos raros. Ediciones treasure hunt disponibles exclusivamente en el evento.</p>
+            <span class="event-place">📍 Centro Comercial Gran Estación</span>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date"><span class="event-day">08</span><span class="event-month">AGO</span></div>
+          <div class="event-info">
+            <span class="event-type">👕 Lanzamiento</span>
+            <h3>Colección Verano Anime 2025</h3>
+            <p>Nueva línea de camisetas personalizadas con los diseños más votados por nuestra comunidad.</p>
+            <span class="event-place">📍 Tienda online y envío nacional</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOCIONES -->
+  <section class="section" id="promociones">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PROMOCIONES</span>
+        <h2 class="section-title">Ofertas especiales</h2>
+      </div>
+      <div class="promo-grid">
+        <div class="promo-card promo-main">
+          <div class="promo-label">COMBO COLECCIONISTA</div>
+          <h3>Pack Anime + Hot Wheels</h3>
+          <p>3 figuras de anime a elección + 5 Hot Wheels random serie premium</p>
+          <div class="promo-price">
+            <span class="old">$350.000</span>
+            <span class="new">$259.900</span>
+          </div>
+          <a href="tienda.html" class="btn-primary">Comprar combo</a>
+        </div>
+        <div class="promo-card">
+          <div class="promo-label">2×1</div>
+          <h3>Camisetas personalizadas</h3>
+          <p>Lleva 2 camisetas y paga solo la más cara. Válido esta semana.</p>
+          <div class="promo-price"><span class="new">2×1</span></div>
+          <a href="tienda.html" class="btn-ghost-small">Ver camisetas</a>
+        </div>
+        <div class="promo-card">
+          <div class="promo-label">ENVÍO GRATIS</div>
+          <h3>Toda la tienda</h3>
+          <p>En compras mayores a $200.000. Delivery express en Bogotá 24h.</p>
+          <div class="promo-price"><span class="new">$0</span></div>
+          <a href="tienda.html" class="btn-ghost-small">Ir a la tienda</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="nl-text">
+          <h2>Sé el primero en enterarte</h2>
+          <p>Novedades, drops exclusivos y códigos de descuento directo a tu correo.</p>
+        </div>
+        <form class="nl-form" onsubmit="return false;">
+          <input type="email" placeholder="tu@correo.com" required/>
+          <button type="submit" class="btn-primary">Suscribirse</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+          <p>La mejor tienda de coleccionables de Colombia. Figuras de anime, Hot Wheels y camisetas únicas.</p>
+          <div class="social-links">
+            <a href="#">📸 Instagram</a>
+            <a href="#">🎵 TikTok</a>
+            <a href="#">💬 WhatsApp</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="figuras.html">Figuras</a></li>
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="tienda.html">Tienda / Pedidos</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <p>📍 Bogotá, Colombia</p>
+          <p>📞 +57 300 000 0000</p>
+          <p>✉️ info@neocollect.co</p>
+          <p>🕐 Lun–Sáb 9am–7pm</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NeoCollect — Todos los derechos reservados &nbsp;|&nbsp; SENA Aprendices</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

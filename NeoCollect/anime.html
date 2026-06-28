@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anime | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+      <span class="logo-dot">●</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link active">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu">
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+          </ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <span class="page-hero-tag">FIGURAS → SUBMENÚ</span>
+  <h1>Figuras Anime</h1>
+  <p>Dragon Ball, Naruto, One Piece, Demon Slayer, Attack on Titan y todos los universos que te apasionan, en figuras de máxima calidad.</p>
+  <div class="submenu-tabs">
+    <a href="figuras.html" class="tab-link">🎭 Todas</a>
+    <a href="cultura-pop.html" class="tab-link">🎬 Cultura Pop</a>
+    <a href="anime.html" class="tab-link active">🗡️ Anime</a>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1rem;">
+  <div class="container">
+
+    <!-- Dragon Ball -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">CLÁSICO ETERNO</span>
+      <h2 class="section-title">Dragon Ball Z / Super</h2>
+    </div>
+    <div class="grid-4" style="margin-bottom:3rem;">
+      <article class="card">
+        <div class="card-badge badge-hot">TOP VENTA</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#001a1a,#00C8D4)">
+          <span class="card-emoji">🐉</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Dragon Ball Super</span>
+          <h3>Goku Ultra Instinct S.H.Figuarts</h3>
+          <p>14cm • 30 puntos articulación • Efectos aura</p>
+          <div class="card-footer"><span class="price">$210.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0010,#CC0066)">
+          <span class="card-emoji">👊</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Dragon Ball Z</span>
+          <h3>Majin Vegeta Dokkan Battle</h3>
+          <p>17cm • Explosión de ki incluida • Diorama</p>
+          <div class="card-footer"><span class="price">$195.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-sale">−30%</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#001a00,#00AA33)">
+          <span class="card-emoji">💚</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Dragon Ball Z</span>
+          <h3>Piccolo Power Up Ichibansho</h3>
+          <p>18cm • Serie especial • Capa y diadema</p>
+          <div class="card-footer">
+            <div><span class="price-old">$165.000</span><br/><span class="price">$115.500</span></div>
+            <a href="tienda.html" class="btn-small">Pedir</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1a00,#CCAA00)">
+          <span class="card-emoji">⭐</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Dragon Ball GT</span>
+          <h3>SSJ4 Goku & Vegeta Diorama</h3>
+          <p>22cm • Set 2 figuras • Edición limitada 1000u</p>
+          <div class="card-footer"><span class="price">$380.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Naruto -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">EL NINJA LEGENDARIO</span>
+      <h2 class="section-title">Naruto Shippuden</h2>
+    </div>
+    <div class="grid-4" style="margin-bottom:3rem;">
+      <article class="card">
+        <div class="card-badge">NUEVO</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0800,#FF6600)">
+          <span class="card-emoji">🍃</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Naruto</span>
+          <h3>Naruto Sage Mode Run S.H.F.</h3>
+          <p>14cm • Pose icónica de carrera • Efecto rana</p>
+          <div class="card-footer"><span class="price">$185.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#0a001a,#4400AA)">
+          <span class="card-emoji">🌸</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Naruto</span>
+          <h3>Sasuke Uchiha Curse Mark</h3>
+          <p>15cm • Alas de maldición • Espada ninja incluida</p>
+          <div class="card-footer"><span class="price">$190.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#001a00,#007722)">
+          <span class="card-emoji">👁️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Naruto</span>
+          <h3>Kakashi Hatake Lightning Blade</h3>
+          <p>16cm • Efecto Chidori LED • 6 manos extras</p>
+          <div class="card-footer"><span class="price">$215.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-hot">HOT</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a001a,#880088)">
+          <span class="card-emoji">🌀</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Naruto</span>
+          <h3>Madara Uchiha Susanoo 1/4</h3>
+          <p>45cm • Gran escala • Con armadura completa</p>
+          <div class="card-footer"><span class="price">$640.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Demon Slayer -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">KIMETSU NO YAIBA</span>
+      <h2 class="section-title">Demon Slayer</h2>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <div class="card-badge badge-hot">POPULAR</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0033,#8B2BE2)">
+          <span class="card-emoji">⚔️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Tanjiro Kamado S.H.Figuarts</h3>
+          <p>16cm • Pintura a mano • Espada intercambiable</p>
+          <div class="card-footer"><span class="price">$189.900</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#001033,#0044CC)">
+          <span class="card-emoji">🌊</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Inosuke Hashibira Beast Breathing</h3>
+          <p>17cm • Máscara extraíble • Espadas duales</p>
+          <div class="card-footer"><span class="price">$145.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge">NUEVO</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1500,#FFCC00)">
+          <span class="card-emoji">⚡</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Zenitsu Agatsuma Thunder Breathing</h3>
+          <p>15cm • Efecto de relámpago • Pose velocidad</p>
+          <div class="card-footer"><span class="price">$165.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0000,#CC0000)">
+          <span class="card-emoji">🌺</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Demon Slayer</span>
+          <h3>Rengoku Kyojuro Flame Breathing</h3>
+          <p>18cm • Llamas en resina UV • Expresión épica</p>
+          <div class="card-footer"><span class="price">$225.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner"><div class="promo-ticker">
+  <span>🗡️ Pre-order One Piece Gear 5 disponible &nbsp;•&nbsp; ⚔️ Attack on Titan Final Season Set llegando en agosto &nbsp;•&nbsp; 🎌 Importadas directamente desde Japón &nbsp;•&nbsp;</span>
+  <span>🗡️ Pre-order One Piece Gear 5 disponible &nbsp;•&nbsp; ⚔️ Attack on Titan Final Season Set llegando en agosto &nbsp;•&nbsp; 🎌 Importadas directamente desde Japón &nbsp;•&nbsp;</span>
+</div></section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)">
+      <p>© 2025 NeoCollect — <a href="index.html" style="color:var(--cyan)">Inicio</a> &nbsp;|&nbsp; <a href="cultura-pop.html" style="color:var(--purple-l)">← Cultura Pop</a></p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

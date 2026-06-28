@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hot Wheels | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo"><span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span><span class="logo-dot">●</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu"><li><a href="cultura-pop.html">Cultura Pop</a></li><li><a href="anime.html">Anime</a></li></ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link active">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+<section class="page-hero">
+  <span class="page-hero-tag">COLECCIÓN DE CARRITOS</span>
+  <h1>Hot Wheels</h1>
+  <p>Desde series básicas hasta los codiciados Treasure Hunt, tenemos los mejores modelos para tu colección.</p>
+</section>
+<section class="section" style="padding-top:1rem;">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active">Todas las series</button>
+      <button class="filter-btn">Treasure Hunt</button>
+      <button class="filter-btn">Car Culture</button>
+      <button class="filter-btn">Premium</button>
+      <button class="filter-btn">Retro</button>
+    </div>
+    <div class="grid-4">
+      <article class="card"><div class="card-badge badge-hot">RARE</div><div class="card-img" style="background:linear-gradient(135deg,#1a0800,#FF6600)"><span class="card-emoji">🏎️</span></div><div class="card-body"><span class="card-cat">Treasure Hunt</span><h3>Ferrari F40 Super TH 2025</h3><p>Llanta de goma real, chasis metálico, numeración especial.</p><div class="card-footer"><span class="price">$85.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-badge">NUEVO</div><div class="card-img" style="background:linear-gradient(135deg,#001a00,#00AA33)"><span class="card-emoji">🚗</span></div><div class="card-body"><span class="card-cat">Car Culture</span><h3>Lamborghini Huracán Performante</h3><p>Serie Japan Historics 3, ruedas Real Riders.</p><div class="card-footer"><span class="price">$45.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-img" style="background:linear-gradient(135deg,#00001a,#0033CC)"><span class="card-emoji">🏁</span></div><div class="card-body"><span class="card-cat">Premium</span><h3>Porsche 911 GT3 RS</h3><p>Edición premium con caja especial y certificado.</p><div class="card-footer"><span class="price">$55.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-badge badge-sale">−20%</div><div class="card-img" style="background:linear-gradient(135deg,#1a0000,#CC0000)"><span class="card-emoji">🚀</span></div><div class="card-body"><span class="card-cat">Retro Entertainment</span><h3>DeLorean Time Machine Back to Future</h3><p>Edición película, con ruedas voladoras.</p><div class="card-footer"><span class="price-old">$65.000</span><span class="price">$52.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-img" style="background:linear-gradient(135deg,#1a1a00,#AAAA00)"><span class="card-emoji">⚡</span></div><div class="card-body"><span class="card-cat">Serie básica</span><h3>Tesla Roadster 2025</h3><p>Modelo eléctrico, acabado especular, caja estándar.</p><div class="card-footer"><span class="price">$15.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-badge badge-hot">HOT</div><div class="card-img" style="background:linear-gradient(135deg,#0a001a,#6600CC)"><span class="card-emoji">🏆</span></div><div class="card-body"><span class="card-cat">Treasure Hunt</span><h3>Dodge Charger Hellcat TH Regular</h3><p>Llama en el capó, llanta de goma.</p><div class="card-footer"><span class="price">$40.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-img" style="background:linear-gradient(135deg,#001a1a,#006666)"><span class="card-emoji">🚙</span></div><div class="card-body"><span class="card-cat">Car Culture</span><h3>Toyota Supra MK4 Fast & Furious</h3><p>Edición película, color naranja icónico.</p><div class="card-footer"><span class="price">$48.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+      <article class="card"><div class="card-img" style="background:linear-gradient(135deg,#1a0800,#884400)"><span class="card-emoji">🏕️</span></div><div class="card-body"><span class="card-cat">Premium</span><h3>Land Rover Defender Safari</h3><p>Serie Safari off-road, pinta mate, accesorios.</p><div class="card-footer"><span class="price">$38.000</span><a href="tienda.html" class="btn-small">Pedir</a></div></div></article>
+    </div>
+  </div>
+</section>
+<section class="promo-banner"><div class="promo-ticker"><span>🏎️ +200 modelos en stock &nbsp;•&nbsp; 🔍 Buscamos modelos específicos &nbsp;•&nbsp; 📦 Todos los carros en caja original &nbsp;•&nbsp; ⭐ Treasure Hunt disponibles esta semana &nbsp;•&nbsp;</span><span>🏎️ +200 modelos en stock &nbsp;•&nbsp; 🔍 Buscamos modelos específicos &nbsp;•&nbsp; 📦 Todos los carros en caja original &nbsp;•&nbsp; ⭐ Treasure Hunt disponibles esta semana &nbsp;•&nbsp;</span></div></section>
+<footer class="site-footer"><div class="container"><div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)"><p>© 2025 NeoCollect — <a href="index.html" style="color:var(--cyan)">Volver al inicio</a></p></div></div></footer>
+<script src="main.js"></script>
+<script>document.querySelectorAll('.filter-btn').forEach(btn=>{btn.addEventListener('click',function(){document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));this.classList.add('active');});});</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nosotros | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+      <span class="logo-dot">●</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu">
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+          </ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link active">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<!-- PERFIL APRENDIZ 1 -->
+<div class="profile-hero">
+  <div class="profile-avatar">🧑‍💻</div>
+  <div class="profile-info">
+    <p class="page-hero-tag" style="margin-bottom:.4rem;">APRENDIZ SENA · DESARROLLADOR WEB</p>
+    <h1 class="profile-name">Laura Daniela Nuñez Lozano</h1>
+    <p class="profile-role">Tecnología en Análisis y Desarrollo de Software · SENA 2025-2026</p>
+    <p class="profile-bio">
+      Aprendiz del SENA cumpliendo con los parametros definidos de las actividades creando una pagina web..
+    </p>
+    <div class="profile-tags">
+      <span class="tag">HTML5</span>
+      <span class="tag">CSS3</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">UI/UX</span>
+      <span class="tag">Neuromarketing</span>
+      <span class="tag">E-commerce</span>
+      <span class="tag">Figuras Anime</span>
+      <span class="tag">Hot Wheels</span>
+    </div>
+  </div>
+</div>
+
+<!-- CV -->
+<div class="cv-section">
+  <div class="cv-grid">
+
+    <!-- Columna izquierda -->
+    <div>
+      <div class="cv-block">
+        <h3>🎓 Formación</h3>
+        <div class="cv-item">
+          <div class="cv-item-title">Tecnología en Análisis y Desarrollo de Software</div>
+          <div class="cv-item-sub">SENA · Centro de Servicios Financieros · Bogotá</div>
+          <p>2025 – 2026 · Ficha de formación · Modalidad presencial. Programa enfocado en desarrollo web, bases de datos, lógica de programación y proyectos de software.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Bachiller Académico</div>
+          <div class="cv-item-sub">Institución Educativa colegio bicentenario de la independencia · Bogotá</div>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Certificación: Aplicaciones en servicio para la nube</div>
+          <div class="cv-item-sub">Platzi / Coursera · Online</div>
+          <p>2024 ·  Aplicaciones en servicio para la nube.</p>
+        </div>
+      </div>
+
+      <div class="cv-block" style="margin-top:2.5rem;">
+        <h3>💼 Proyectos</h3>
+        <div class="cv-item">
+          <div class="cv-item-title">NeoCollect — Tienda Online</div>
+          <div class="cv-item-sub">Proyecto de ficha SENA · 2025</div>
+          <p>Diseño y desarrollo completo de sitio web e-commerce con HTML5, CSS3 y JavaScript. Implementación de neuromarketing en el diseño visual y UX.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Sistema de Inventario Simple</div>
+          <div class="cv-item-sub">Proyecto académico · 2024</div>
+          <p>Aplicación web básica para control de inventario con CRUD en JavaScript, localStorage y estilos responsivos.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Landing Page para Café Local</div>
+          <div class="cv-item-sub">Proyecto real · Bogotá 2024</div>
+          <p>Diseño y maquetación de página informativa para cafetería bogotana. Resultado: 40% más consultas por WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Columna derecha -->
+    <div>
+      <div class="cv-block">
+        <h3>⚡ Habilidades técnicas</h3>
+        <div class="skills-grid">
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">HTML5 / Semántica web</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="90%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">CSS3 / Animaciones</span><span class="skill-pct">85%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="85%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">JavaScript Básico–Medio</span><span class="skill-pct">70%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="70%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">Diseño UI / Figma</span><span class="skill-pct">75%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="75%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">Git / GitHub</span><span class="skill-pct">60%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="60%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">Responsive Design</span><span class="skill-pct">88%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="88%" style="width:0%"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-top"><span class="skill-name">MySQL / Bases de datos</span><span class="skill-pct">55%</span></div>
+            <div class="skill-track"><div class="skill-fill" data-width="55%" style="width:0%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-block" style="margin-top:2.5rem;">
+        <h3>🌟 Habilidades blandas</h3>
+        <div class="cv-item">
+          <div class="cv-item-title">Trabajo en equipo</div>
+          <p>Experiencia colaborando en proyectos de ficha con metodologías ágiles básicas (Scrum simplificado).</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Creatividad y diseño</div>
+          <p>Capacidad para proponer conceptos visuales únicos, como el estilo cyberpunk-anime de esta tienda.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Autodidacta</div>
+          <p>Aprendizaje continuo mediante plataformas online, tutoriales y práctica constante de proyectos reales.</p>
+        </div>
+        <div class="cv-item">
+          <div class="cv-item-title">Comunicación</div>
+          <p>Habilidad para presentar proyectos técnicos de forma clara a instructores y compañeros de ficha.</p>
+        </div>
+      </div>
+
+      <div class="cv-block" style="margin-top:2.5rem;">
+        <h3>📬 Contacto</h3>
+        <div class="cv-item">
+          <div class="cv-item-title">Información de contacto</div>
+          <p>📧 tucorreo@email.com<br/>📞 +57 300 000 0000<br/>📍 Bogotá, Colombia<br/>💼 LinkedIn: linkedin.com/in/tuperfil<br/>🐙 GitHub: github.com/tuusuario</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sobre el proyecto -->
+  <div style="margin-top:3rem;background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;">
+    <div style="position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--purple),var(--cyan),var(--green))"></div>
+    <p class="page-hero-tag" style="margin-bottom:.5rem;">SOBRE ESTE PROYECTO</p>
+    <h2 style="font-family:var(--font-h);font-size:1.5rem;font-weight:700;margin-bottom:1rem;">¿Por qué NeoCollect?</h2>
+    <p style="color:rgba(240,240,255,.7);line-height:1.8;max-width:700px;">
+      NeoCollect nació como proyecto de formación del SENA para la ficha de  Aplicaciones en servicio para la nube. 
+      El diseño fue pensado con principios de <strong style="color:var(--purple-l)">neuromarketing</strong>: colores de alto contraste que activan respuestas emocionales, 
+      animaciones que dirigen la atención hacia las llamadas a la acción, y una paleta <strong style="color:var(--cyan)">cyberpunk</strong> que conecta con el público 
+      joven amante del anime y los coleccionables. Cada decisión de diseño tiene un propósito estratégico.
+    </p>
+    <div style="display:flex;gap:1rem;margin-top:1.5rem;flex-wrap:wrap;">
+      <a href="tienda.html" class="btn-primary">Ver la tienda</a>
+      <a href="index.html" class="btn-ghost">Volver al inicio</a>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)">
+      <p>© 2025 NeoCollect · Proyecto SENA · Bogotá, Colombia</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+  // Activar barras de habilidades al cargar la página
+  setTimeout(() => {
+    document.querySelectorAll('.skill-fill').forEach(el => {
+      el.style.width = el.getAttribute('data-width');
+    });
+  }, 500);
+</script>
+</body>
+</html>

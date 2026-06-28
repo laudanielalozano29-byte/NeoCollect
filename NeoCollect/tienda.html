@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tienda / Pedidos | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+      <span class="logo-dot">●</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu">
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+          </ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn active">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<div class="form-section">
+  <div style="text-align:center;margin-bottom:2.5rem;">
+    <span class="page-hero-tag">FORMULARIO DE PEDIDO</span>
+    <h1 style="font-family:var(--font-d);font-size:clamp(1.8rem,4vw,3rem);font-weight:900;background:linear-gradient(135deg,var(--white),var(--purple-l) 50%,var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:.5rem;">Haz tu pedido</h1>
+    <p style="color:rgba(240,240,255,.6);">Completa el formulario y nos comunicaremos contigo en menos de 2 horas hábiles.</p>
+  </div>
+
+  <div class="form-card">
+    <form id="orderForm">
+
+      <!-- DATOS PERSONALES -->
+      <p class="form-section-title">👤 Datos personales</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nombre">Nombres *</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required/>
+        </div>
+        <div class="form-group">
+          <label for="apellidos">Apellidos *</label>
+          <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="email">Correo electrónico *</label>
+          <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required/>
+        </div>
+        <div class="form-group">
+          <label for="telefono">Teléfono / WhatsApp *</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000" required/>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="documento">Número de documento</label>
+        <input type="text" id="documento" name="documento" placeholder="CC / TI / NIT"/>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <!-- PRODUCTO -->
+      <p class="form-section-title">🛒 Producto a ordenar</p>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="categoria">Categoría de producto *</label>
+          <select id="categoria" name="categoria" required onchange="updateSubcat()">
+            <option value="" disabled selected>Selecciona una categoría</option>
+            <option value="figura-anime">Figura de Anime</option>
+            <option value="figura-pop">Figura Cultura Pop</option>
+            <option value="hotwheels">Hot Wheels</option>
+            <option value="camiseta">Camiseta Personalizada</option>
+            <option value="combo">Combo / Pack especial</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="subcategoria">Especificación</label>
+          <select id="subcategoria" name="subcategoria">
+            <option value="">— Primero elige categoría —</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="producto">Nombre exacto del producto *</label>
+        <input type="text" id="producto" name="producto" placeholder="Ej: Goku Ultra Instinct S.H.Figuarts, Ferrari F40 Hot Wheels..." required/>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="cantidad">Cantidad *</label>
+          <input type="number" id="cantidad" name="cantidad" min="1" max="20" value="1" required/>
+        </div>
+        <div class="form-group">
+          <label for="talla">Talla (solo camisetas)</label>
+          <select id="talla" name="talla">
+            <option value="">No aplica</option>
+            <option value="XS">XS</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+            <option value="XXL">XXL</option>
+            <option value="3XL">3XL</option>
+          </select>
+        </div>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <!-- ENVÍO -->
+      <p class="form-section-title">🚚 Información de entrega</p>
+      <div class="form-group">
+        <label for="ciudad">Ciudad de destino *</label>
+        <select id="ciudad" name="ciudad" required>
+          <option value="" disabled selected>Selecciona tu ciudad</option>
+          <option value="bogota">Bogotá D.C.</option>
+          <option value="medellin">Medellín</option>
+          <option value="cali">Cali</option>
+          <option value="barranquilla">Barranquilla</option>
+          <option value="cartagena">Cartagena</option>
+          <option value="bucaramanga">Bucaramanga</option>
+          <option value="pereira">Pereira</option>
+          <option value="manizales">Manizales</option>
+          <option value="cucuta">Cúcuta</option>
+          <option value="ibague">Ibagué</option>
+          <option value="otra">Otra ciudad</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="direccion">Dirección completa *</label>
+        <input type="text" id="direccion" name="direccion" placeholder="Calle 123 # 45-67, Apto 302, Barrio..." required/>
+      </div>
+      <div class="form-group">
+        <label for="barrio">Barrio / Localidad</label>
+        <input type="text" id="barrio" name="barrio" placeholder="Nombre del barrio o localidad"/>
+      </div>
+      <div class="form-group">
+        <label for="envio">Tipo de envío *</label>
+        <select id="envio" name="envio" required>
+          <option value="" disabled selected>Selecciona el tipo</option>
+          <option value="express">📦 Express (24h) — Bogotá $12.000</option>
+          <option value="estandar">🚚 Estándar (3-5 días) — $15.000</option>
+          <option value="gratis">🎁 Envío gratis (compras +$200.000)</option>
+          <option value="recoge">🏪 Recoge en punto (Bogotá — Gratis)</option>
+        </select>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <!-- PAGO -->
+      <p class="form-section-title">💳 Método de pago</p>
+      <div class="form-group">
+        <label for="pago">Forma de pago *</label>
+        <select id="pago" name="pago" required>
+          <option value="" disabled selected>Selecciona cómo pagarás</option>
+          <option value="nequi">📱 Nequi</option>
+          <option value="daviplata">📱 Daviplata</option>
+          <option value="transferencia">🏦 Transferencia bancaria</option>
+          <option value="efectivo">💵 Efectivo (contraentrega)</option>
+          <option value="tarjeta">💳 Tarjeta débito/crédito (PSE)</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="cupon">Código de descuento</label>
+          <input type="text" id="cupon" name="cupon" placeholder="NEO10, ANIME25..."/>
+        </div>
+        <div class="form-group" style="display:flex;align-items:flex-end;">
+          <button type="button" onclick="aplicarCupon()" class="btn-ghost-small" style="width:100%;justify-content:center;padding:.8rem;">Aplicar cupón</button>
+        </div>
+      </div>
+
+      <hr class="form-divider"/>
+
+      <!-- NOTAS -->
+      <p class="form-section-title">📝 Detalles adicionales</p>
+      <div class="form-group">
+        <label for="notas">Notas del pedido</label>
+        <textarea id="notas" name="notas" placeholder="Instrucciones especiales, personalización de camiseta, referencia de color, etc."></textarea>
+      </div>
+      <div class="form-group">
+        <label for="como">¿Cómo nos conociste?</label>
+        <select id="como" name="como">
+          <option value="">— Opcional —</option>
+          <option value="instagram">Instagram</option>
+          <option value="tiktok">TikTok</option>
+          <option value="recomendacion">Recomendación</option>
+          <option value="google">Google</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="otro">Otro</option>
+        </select>
+      </div>
+
+      <!-- CONSENTIMIENTOS -->
+      <hr class="form-divider"/>
+      <label class="form-check">
+        <input type="checkbox" name="terminos" required/>
+        Acepto los <a href="#" style="color:var(--cyan)">términos y condiciones</a> y la <a href="#" style="color:var(--cyan)">política de privacidad</a> *
+      </label>
+      <label class="form-check">
+        <input type="checkbox" name="newsletter"/>
+        Quiero recibir novedades, promociones y drops exclusivos por email
+      </label>
+      <label class="form-check">
+        <input type="checkbox" name="whatsapp"/>
+        Autorizo contacto por WhatsApp para confirmar mi pedido
+      </label>
+
+      <div id="cupon-msg" style="display:none;padding:.6rem 1rem;border-radius:8px;margin-bottom:1rem;font-family:var(--font-h);font-size:.85rem;"></div>
+
+      <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:1rem;font-size:1rem;border-radius:12px;">
+        ✅ Enviar pedido
+      </button>
+      <p style="text-align:center;font-size:.78rem;color:var(--grey);margin-top:.75rem;">
+        🔒 Tus datos están protegidos. Te contactaremos en menos de 2 horas hábiles para confirmar disponibilidad y pago.
+      </p>
+    </form>
+  </div>
+</div>
+
+<section class="promo-banner" style="margin-top:3rem;"><div class="promo-ticker">
+  <span>🔒 Compra 100% segura &nbsp;•&nbsp; 📦 Empaque protegido &nbsp;•&nbsp; 💬 Atención por WhatsApp &nbsp;•&nbsp; ✅ Confirmación inmediata &nbsp;•&nbsp;</span>
+  <span>🔒 Compra 100% segura &nbsp;•&nbsp; 📦 Empaque protegido &nbsp;•&nbsp; 💬 Atención por WhatsApp &nbsp;•&nbsp; ✅ Confirmación inmediata &nbsp;•&nbsp;</span>
+</div></section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)">
+      <p>© 2025 NeoCollect — <a href="index.html" style="color:var(--cyan)">Volver al inicio</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script>
+const subcats = {
+  'figura-anime': ['Dragon Ball / DBZ','Naruto / Shippuden','Demon Slayer','One Piece','Attack on Titan','My Hero Academia','Jujutsu Kaisen','Otra serie'],
+  'figura-pop':   ['Marvel / MCU','DC Comics','Star Wars','Harry Potter','Gaming','Disney / Pixar','Otro'],
+  'hotwheels':    ['Serie básica','Serie premium','Treasure Hunt','Super Treasure Hunt','Car Culture','Retro Entertainment','Otra serie'],
+  'camiseta':     ['Anime - Diseño estándar','Anime - Diseño premium','Gaming','Cultura pop','Diseño personalizado propio','Otra'],
+  'combo':        ['Pack Anime (3 figuras)','Pack Hot Wheels (5 autos)','Pack Camisetas 2×1','Combo Anime + Hot Wheels','Combo personalizado']
+};
+function updateSubcat() {
+  const cat = document.getElementById('categoria').value;
+  const sub = document.getElementById('subcategoria');
+  sub.innerHTML = '<option value="">— Selecciona —</option>';
+  if (subcats[cat]) {
+    subcats[cat].forEach(o => {
+      const opt = document.createElement('option');
+      opt.value = o.toLowerCase().replace(/\s/g,'-');
+      opt.textContent = o;
+      sub.appendChild(opt);
+    });
+  }
+}
+function aplicarCupon() {
+  const code = document.getElementById('cupon').value.trim().toUpperCase();
+  const msg = document.getElementById('cupon-msg');
+  const cupones = { 'NEO10':'10% de descuento aplicado ✅', 'ANIME25':'25% en figuras de anime ✅', 'SENA2025':'Descuento especial SENA 15% ✅' };
+  msg.style.display = 'block';
+  if (cupones[code]) {
+    msg.textContent = '🎉 ' + cupones[code];
+    msg.style.background = 'rgba(57,255,20,.1)';
+    msg.style.border = '1px solid rgba(57,255,20,.3)';
+    msg.style.color = '#39FF14';
+  } else {
+    msg.textContent = '❌ Código no válido o expirado.';
+    msg.style.background = 'rgba(255,50,50,.1)';
+    msg.style.border = '1px solid rgba(255,50,50,.3)';
+    msg.style.color = '#FF6666';
+  }
+}
+</script>
+</body>
+</html>

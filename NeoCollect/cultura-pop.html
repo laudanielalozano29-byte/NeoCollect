@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cultura Pop | NeoCollect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Orbitron:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-neo">NEO</span><span class="logo-collect">COLLECT</span>
+      <span class="logo-dot">●</span>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li class="has-submenu">
+          <a href="figuras.html" class="nav-link active">Figuras <span class="arrow">▾</span></a>
+          <ul class="submenu">
+            <li><a href="cultura-pop.html">Cultura Pop</a></li>
+            <li><a href="anime.html">Anime</a></li>
+          </ul>
+        </li>
+        <li><a href="hotwheels.html" class="nav-link">Hot Wheels</a></li>
+        <li><a href="camisetas.html" class="nav-link">Camisetas</a></li>
+        <li><a href="nosotros.html" class="nav-link">Nosotros</a></li>
+        <li><a href="tienda.html" class="nav-btn">🛒 Tienda</a></li>
+      </ul>
+    </nav>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <span class="page-hero-tag">FIGURAS → SUBMENÚ</span>
+  <h1>Cultura Pop</h1>
+  <p>Marvel, DC, Star Wars, Harry Potter y todo el universo del cine y las series que marcaron generaciones.</p>
+  <div class="submenu-tabs">
+    <a href="figuras.html" class="tab-link">🎭 Todas</a>
+    <a href="cultura-pop.html" class="tab-link active">🎬 Cultura Pop</a>
+    <a href="anime.html" class="tab-link">🗡️ Anime</a>
+  </div>
+</section>
+
+<section class="section" style="padding-top:1rem;">
+  <div class="container">
+
+    <!-- Universo Marvel -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">UNIVERSO MARVEL</span>
+      <h2 class="section-title">Superhéroes MCU</h2>
+    </div>
+    <div class="grid-4" style="margin-bottom:3rem;">
+      <article class="card">
+        <div class="card-badge badge-hot">TOP</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#330000,#CC0000)">
+          <span class="card-emoji">🕷️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Spider-Man</span>
+          <h3>Spider-Man Integrated Suit MAFEX</h3>
+          <p>16cm • Figura articulada 26 puntos • Telarañas incluidas</p>
+          <div class="card-footer"><span class="price">$260.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0600,#CC4400)">
+          <span class="card-emoji">🦸</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Iron Man</span>
+          <h3>Iron Man Mark L Diecast 1/6</h3>
+          <p>32cm • Carcasa metálica • Reactores LED</p>
+          <div class="card-footer"><span class="price">$520.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-sale">−20%</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#000a1a,#0055CC)">
+          <span class="card-emoji">🪃</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Capitán América</span>
+          <h3>Cap Endgame Broken Shield ARTFX+</h3>
+          <p>20cm • Diorama + escudo roto • Edición limitada</p>
+          <div class="card-footer">
+            <div><span class="price-old">$195.000</span><br/><span class="price">$156.000</span></div>
+            <a href="tienda.html" class="btn-small">Pedir</a>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0033,#660099)">
+          <span class="card-emoji">💜</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Thanos</span>
+          <h3>Thanos Infinity Gauntlet Bust</h3>
+          <p>22cm • Resina premium • Guantelete intercambiable</p>
+          <div class="card-footer"><span class="price">$340.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+
+    <!-- DC Comics -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">DC COMICS</span>
+      <h2 class="section-title">Villanos y Héroes DC</h2>
+    </div>
+    <div class="grid-4" style="margin-bottom:3rem;">
+      <article class="card">
+        <div class="card-badge">NUEVO</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#00001a,#0033CC)">
+          <span class="card-emoji">🦇</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Batman</span>
+          <h3>Batman Arkham Knight 1/6 Scale</h3>
+          <p>30cm • Con Batgadgets • LED en ojos</p>
+          <div class="card-footer"><span class="price">$415.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1000,#AA6600)">
+          <span class="card-emoji">🃏</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Joker</span>
+          <h3>Joker Joaquin Phoenix Statue</h3>
+          <p>28cm • Traje detallado • Pintura envejecida</p>
+          <div class="card-footer"><span class="price">$375.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#001a00,#006600)">
+          <span class="card-emoji">⚡</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">The Flash</span>
+          <h3>Flash Speed Force Dynamic Statue</h3>
+          <p>24cm • Efecto de velocidad • Base de relámpagos</p>
+          <div class="card-footer"><span class="price">$290.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge badge-sale">−15%</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#1a1a00,#888800)">
+          <span class="card-emoji">🐝</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Wonder Woman</span>
+          <h3>Wonder Woman Golden Eagle 1/4</h3>
+          <p>44cm • Gran escala • Armadura dorada completa</p>
+          <div class="card-footer">
+            <div><span class="price-old">$680.000</span><br/><span class="price">$578.000</span></div>
+            <a href="tienda.html" class="btn-small">Pedir</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Otros universos -->
+    <div class="section-header" style="text-align:left;margin-bottom:1.5rem;">
+      <span class="section-tag">OTROS UNIVERSOS</span>
+      <h2 class="section-title">Star Wars · Harry Potter · Gaming</h2>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <div class="card-badge">STAR WARS</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#0a0a0a,#333)">
+          <span class="card-emoji">⚔️</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Star Wars</span>
+          <h3>Darth Vader 1/6 Scale Hot Toys</h3>
+          <p>35cm • Con sable de luz LED • Capa de tela real</p>
+          <div class="card-footer"><span class="price">$780.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#1a0000,#8B0000)">
+          <span class="card-emoji">🪄</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Harry Potter</span>
+          <h3>Hermione Granger Prime Scale</h3>
+          <p>28cm • Uniforme Hogwarts • Varita y libro</p>
+          <div class="card-footer"><span class="price">$320.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-badge">GAMING</div>
+        <div class="card-img" style="background:linear-gradient(135deg,#001a0a,#006633)">
+          <span class="card-emoji">🍄</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Nintendo</span>
+          <h3>Link Tears of the Kingdom Figure</h3>
+          <p>22cm • Con Maestro Espada • Caja coleccionable</p>
+          <div class="card-footer"><span class="price">$245.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img" style="background:linear-gradient(135deg,#0a0a1a,#2200AA)">
+          <span class="card-emoji">🎮</span>
+        </div>
+        <div class="card-body">
+          <span class="card-cat">Gaming</span>
+          <h3>Kratos God of War Ragnarök</h3>
+          <p>26cm • Hacha Leviatán • Escudo del Berserkir</p>
+          <div class="card-footer"><span class="price">$410.000</span><a href="tienda.html" class="btn-small">Pedir</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="promo-banner"><div class="promo-ticker">
+  <span>🎬 Figuras 100% originales &nbsp;•&nbsp; 🧾 Factura electrónica incluida &nbsp;•&nbsp; 🔐 Pago seguro &nbsp;•&nbsp; ✈️ Envío a todo Colombia &nbsp;•&nbsp;</span>
+  <span>🎬 Figuras 100% originales &nbsp;•&nbsp; 🧾 Factura electrónica incluida &nbsp;•&nbsp; 🔐 Pago seguro &nbsp;•&nbsp; ✈️ Envío a todo Colombia &nbsp;•&nbsp;</span>
+</div></section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="padding-top:1.5rem;border-top:1px solid var(--border)">
+      <p>© 2025 NeoCollect — <a href="index.html" style="color:var(--cyan)">Volver al inicio</a> &nbsp;|&nbsp; <a href="anime.html" style="color:var(--purple-l)">Ver Anime →</a></p>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
